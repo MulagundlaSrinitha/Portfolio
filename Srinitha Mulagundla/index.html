@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Srinitha Mulagundla</title>
+<meta name="claude:search" content="Personal portfolio website of Srinitha Mulagundla, a computer science graduate working in machine learning and web development. Visitors drag a slider over a brain MRI to reveal a model's saliency map, page through screenshots of a careers portal, explore a confusion matrix and play a leaf disease guessing game. Deep indigo, forest green and leaf green bands.">
+<meta name="description" content="Srinitha Mulagundla builds machine learning models and the web apps around them.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@500;700;800&family=Red+Hat+Text:wght@400;500;600&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0b0b26);--ink:light-dark(#0d0c3a,#eceaff);--soft:light-dark(#4b4a72,#b5b3d9);--line:light-dark(#d5d3ee,#33325e);--night:#02023f;--mint:#8ce8c8;--lav:light-dark(#e6e4ff,#17164a);--leaf:light-dark(#dbe8a4,#2b3510)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.55 "Red Hat Text",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Red Hat Display",system-ui,sans-serif;line-height:1.05;margin:0;text-wrap:balance;letter-spacing:-.02em}
+h2{font-size:clamp(32px,4.6vw,52px);font-weight:800}h3{font-size:21px;font-weight:700;letter-spacing:-.01em;line-height:1.25}
+p{margin:0;max-width:62ch}a{color:inherit;text-underline-offset:4px}img{display:block;max-width:100%}ul{margin:0;padding:0;list-style:none}
+.band{padding:clamp(56px,8vw,104px) max(5vw,18px)}.in{max-width:1200px;margin:auto}
+button,.btn{font:600 16px/1.2 "Red Hat Text",system-ui,sans-serif;min-height:44px;padding:12px 18px;border-radius:8px;border:1.5px solid currentColor;background:none;color:inherit;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center}
+:focus-visible{outline:3px solid #ff8a70;outline-offset:3px}
+.row{display:flex;flex-wrap:wrap;gap:10px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+
+<style>
+.night{background:var(--night);color:#f3f2ff;--soft:#bdbbe6}
+nav{position:sticky;top:0;z-index:5;background:var(--night);color:#f3f2ff;padding:0 max(5vw,18px)}
+nav .in{display:flex;justify-content:space-between;align-items:center;gap:16px;min-height:60px}
+nav a{text-decoration:none;font-weight:500;padding:12px 0}nav a:hover{text-decoration:underline}
+nav b{font:700 18px "Red Hat Display",system-ui,sans-serif;white-space:nowrap}nav .l{display:flex;gap:clamp(14px,2.4vw,30px)}
+.hero{padding:clamp(20px,3vw,40px) max(5vw,18px) clamp(48px,6vw,80px)}
+.hero .in{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(24px,5vw,72px);align-items:center}
+h1{font-size:clamp(42px,6.6vw,84px);font-weight:800;line-height:.98}
+.lead{font-size:clamp(19px,2vw,23px);line-height:1.4;margin:22px 0 28px;color:#dddcfb;max-width:30ch}
+.fill{background:var(--mint);color:var(--night);border-color:var(--mint)}
+.scan{position:relative;width:min(100%,470px,60vh);margin:auto;aspect-ratio:373/431;touch-action:pan-y}
+.scan .m{position:absolute;inset:0;-webkit-mask:radial-gradient(closest-side,#000 88%,transparent);mask:radial-gradient(closest-side,#000 88%,transparent);background:#00003d}
+.scan img{position:absolute;inset:0;width:100%;height:100%}
+.scan .a{mix-blend-mode:lighten}.scan .s{clip-path:inset(0 0 0 var(--x,50%))}
+.scan i{position:absolute;top:4%;bottom:4%;left:var(--x,50%);width:2px;margin-left:-1px;background:var(--mint);pointer-events:none}
+.scan i::after{content:"";position:absolute;top:50%;left:50%;width:38px;height:38px;margin:-19px;border-radius:50%;background:var(--mint) linear-gradient(var(--night),var(--night)) center/2px 14px no-repeat;box-shadow:0 0 0 6px #02023f88}
+.scan input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:ew-resize}
+.scan input:focus-visible~i::after{outline:3px solid #ff8a70;outline-offset:3px}
+.ends{display:flex;justify-content:space-between;max-width:470px;margin:6px auto 0;font-weight:600;font-size:15px}
+.cap{font-size:14.5px;color:var(--soft);max-width:470px;margin:8px auto 0}
+@media(max-width:680px){.hero .in{grid-template-columns:minmax(0,1fr)}nav .h{display:none}nav b{font-size:16px}.lead{margin:16px 0 20px}.scan{width:min(100%,360px)}}
+</style>
+<nav class="night" aria-label="Main"><div class="in"><b>Srinitha M.</b><div class="l"><a href="#work">Work</a><a class="h" href="#skills">Skills</a><a class="h" href="#experience">Experience</a><a href="#contact">Contact</a></div></div></nav>
+<header class="night hero"><div class="in">
+<div><h1>Srinitha Mulagundla</h1>
+<p class="lead">I build machine learning models and the web apps around them.</p>
+<div class="row"><a class="btn fill" href="#work">See my work</a><a class="btn" href="https://github.com/MulagundlaSrinitha">GitHub</a><a class="btn" href="https://www.linkedin.com/in/srinithamulagundla/">LinkedIn</a></div></div>
+<div><div class="scan" id="scan"><div class="m"><img class="a" src="img/mri.jpg" alt="Brain MRI slice"><img class="s" src="img/sal.jpg" alt="The same slice with a saliency map; green and yellow specks mark influential pixels"></div>
+<input id="reveal" type="range" min="0" max="100" value="50" aria-label="Reveal the saliency map"><i></i></div>
+<div class="ends"><span>The scan</span><span>What the model looked at</span></div>
+<p class="cap">Drag across. Brighter specks are pixels that most affected the prediction. Student project, not a diagnostic tool. <a href="#brain">How well did it do?</a></p></div>
+</div></header>
+
+<style>
+.forest{background:#1b4332;color:#f1faf4;--soft:#bfdccb}
+.two{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:20px clamp(24px,5vw,72px);align-items:end;margin-bottom:34px}
+.two p{color:var(--soft)}
+.win{border-radius:12px;overflow:hidden;background:#fff;box-shadow:0 24px 60px #0006}
+.win .bar{display:flex;gap:7px;padding:12px 14px;background:#dfeae3}.win .bar span{width:11px;height:11px;border-radius:50%;background:#9fbcab}
+.win img{width:100%;aspect-ratio:1360/850}
+.tabs{margin-bottom:16px}.tabs [aria-pressed=true]{background:#f1faf4;color:#1b4332}
+.facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:26px clamp(20px,4vw,48px);margin:36px 0 28px}.facts p{color:var(--soft);margin-top:6px}
+@media(max-width:680px){.two,.facts{grid-template-columns:minmax(0,1fr)}}
+</style>
+<main><section class="band forest" id="work"><div class="in">
+<div class="two"><h2>NEXT360 careers portal</h2><p>A public job site and the admin dashboard that runs hiring behind it, for an organic products company.</p></div>
+<div class="row tabs" id="tabs" role="group" aria-label="Screens"></div>
+<div class="win"><div class="bar"><span></span><span></span><span></span></div><img id="shot" src="img/admin.jpg" alt="Admin dashboard"></div>
+<p class="cap" id="shotcap" style="margin:12px 0 0;max-width:none" aria-live="polite"></p>
+<div class="facts"><div><h3>For candidates</h3><p>Search and filter jobs, read the details, apply, and track an application.</p></div><div><h3>For the hiring team</h3><p>Post and edit jobs, review candidates, schedule interviews and manage teams.</p></div><div><h3>My part</h3><p>I built the main site and moved it from sample data to a PostgreSQL database. A teammate later fixed deployment and error handling.</p></div></div>
+<div class="row" style="align-items:center;justify-content:space-between"><p>Next.js, React, TypeScript, Tailwind CSS, Prisma, PostgreSQL</p><a class="btn" href="https://github.com/MulagundlaSrinitha/NEXT360-Careers-Page">View the code</a></div>
+</div></section>
+
+<style>
+.lav{background:var(--lav)}.lav p,.leaf p{color:var(--ink)}
+.cm{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.35fr);gap:clamp(28px,5vw,72px)}
+.big{font:800 clamp(64px,10vw,124px)/.9 "Red Hat Display",system-ui,sans-serif;letter-spacing:-.04em;margin-bottom:12px}
+.cm p+p{margin-top:16px}.pick{margin:14px 0 22px}.pick [aria-pressed=true]{background:var(--ink);color:var(--lav)}
+.br{display:grid;grid-template-columns:6.6em minmax(0,1fr) 2.2em;gap:12px;align-items:center;margin:10px 0}
+.br div{height:34px;background:light-dark(#d2cffa,#26256a);border-radius:5px;overflow:hidden}.br div i{display:block;height:100%;background:light-dark(#7773c9,#7f7bd8);transition:width .35s}.br.ok div i{background:light-dark(#0f8a68,#8ce8c8)}
+.br b{font-variant-numeric:tabular-nums;text-align:right}.say{font-weight:600;min-height:3.2em;margin-top:18px}
+@media(max-width:680px){.cm{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band lav" id="brain"><div class="in">
+<div class="two"><h2>Brain tumor MRI classifier</h2><p>A neural network that sorts scans into glioma, meningioma, pituitary tumor or no tumor, then shows which pixels drove its answer. Final-year project, team of six.</p></div>
+<div class="cm"><div><div class="big">77.7%</div><p>accuracy on 197 test scans, after training on 2,892.</p>
+<p>The average hides the real story. The model finds every meningioma in the test set but misses three out of four gliomas.</p>
+<p>It scored 99.8% on its own training scans, a clear sign of overfitting. Augmentation and transfer learning are the next things to try.</p>
+<p>TensorFlow, Keras, scikit-learn</p><div class="row" style="margin-top:22px"><a class="btn" href="https://github.com/MulagundlaSrinitha/Brain-Tumor-MRI-Classification-using-Exaplainable-AI">View the code</a></div></div>
+<div><h3>Pick a true diagnosis to see what the model said</h3><div class="row pick" id="pick" role="group" aria-label="True diagnosis"></div><div id="bars"></div><p class="say" id="say" aria-live="polite"></p></div></div>
+</div></section>
+
+<style>
+.leaf{background:var(--leaf)}
+.game{display:grid;grid-template-columns:minmax(0,420px) minmax(0,1fr);gap:clamp(24px,5vw,72px);align-items:center}
+.game img{width:100%;aspect-ratio:1;border-radius:50% 8px 50% 8px;object-fit:cover}
+.game .row{margin:18px 0}.game #res{min-height:5em}.game #next{background:light-dark(#2f4310,#dbe8a4);color:light-dark(#fff,#1c2407);border-color:transparent}
+.game [data-g].on{background:light-dark(#2f4310,#dbe8a4);color:light-dark(#fff,#1c2407)}button:disabled{cursor:default;opacity:.6}button.on:disabled{opacity:1}
+@media(max-width:680px){.game{grid-template-columns:minmax(0,1fr)}.game img{max-width:300px;margin:auto}}
+</style>
+<section class="band leaf" id="leaf"><div class="in">
+<div class="two"><h2>Potato leaf disease detector</h2><p>An image classifier trained in TensorFlow on a set of 2,152 leaf photos. It reached 91.4% accuracy on the test photos.</p></div>
+<div class="game"><img id="lf" src="img/leaf0.jpg" alt="Potato leaf to diagnose">
+<div><h3 id="q">Can you match the model? Leaf 1 of 6</h3><div class="row" id="guess" role="group" aria-label="Your diagnosis"><button data-g="Healthy">Healthy</button><button data-g="Early blight">Early blight</button><button data-g="Late blight">Late blight</button></div>
+<p id="res" aria-live="polite">Early blight usually shows as scattered dark spots. Late blight spreads in larger brown patches.</p>
+<div class="row"><button id="next">Next leaf</button><a class="btn" href="https://github.com/MulagundlaSrinitha/leaf-disease-detection">View the code</a></div>
+<p style="font-size:14.5px">These are saved predictions from my notebook, all of them correct. The model isn't running on this page.</p></div></div>
+</div></section></main>
+
+<style>
+.sk{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px clamp(20px,4vw,56px);margin:34px 0 clamp(56px,8vw,96px)}
+.sk li{padding:9px 0;border-bottom:1px solid var(--line)}.sk h3{margin-bottom:8px}
+.tl>li{display:grid;grid-template-columns:11em minmax(0,1fr);gap:4px 32px;padding:24px 0;border-top:1px solid var(--line)}.tl{margin-top:30px}.tl span{color:var(--soft)}.tl p{margin-top:6px;color:var(--soft)}
+@media(max-width:680px){.sk,.tl>li{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="skills"><div class="in"><h2>Skills</h2>
+<div class="sk"><div><h3>Machine learning</h3><ul><li>Python</li><li>TensorFlow and Keras</li><li>scikit-learn</li><li>OpenCV</li></ul></div><div><h3>Data</h3><ul><li>SQL and PostgreSQL</li><li>Pandas and NumPy</li><li>Matplotlib and Seaborn</li><li>Jupyter and Google Colab</li></ul></div><div><h3>Web</h3><ul><li>JavaScript and TypeScript</li><li>React and Next.js</li><li>Tailwind CSS</li><li>Prisma and Git</li></ul></div></div>
+<h2 id="experience">Experience and education</h2>
+<ul class="tl"><li><span>Feb to May 2026</span><div><h3>LLM Post-Training Intern, Ethara.AI</h3><p>Reviewed AI-generated outputs for quality, accuracy and how well they followed the task, and flagged weaknesses and edge cases. Remote.</p></div></li>
+<li><span>2022 to 2026</span><div><h3>B.Tech in Computer Science, SR University</h3><p>GPA 8.8 out of 10. Selected in the college round of Smart India Hackathon.</p></div></li>
+<li><span>2024</span><div><h3>Courses completed</h3><p>Introduction to Networks (Cisco), Theory of Computation (NPTEL), Data Analytics Essentials (AICTE).</p></div></li></ul>
+</div></section>
+
+<style>.end .in{display:grid;gap:22px}.end a.mail{font:700 clamp(21px,4.4vw,46px)/1.15 "Red Hat Display",system-ui,sans-serif;letter-spacing:-.02em;overflow-wrap:anywhere;text-decoration-thickness:2px;color:var(--mint)}</style>
+<footer class="band night end" id="contact"><div class="in"><h2>Let's talk</h2><p class="lead" style="margin:0;max-width:46ch">I'm open to work in Warangal, on-site or hybrid.</p>
+<a class="mail" href="mailto:mulagundlasrinitha@gmail.com">mulagundlasrinitha@gmail.com</a>
+<div class="row"><button class="fill" id="copy">Copy email</button><a class="btn" href="https://www.linkedin.com/in/srinithamulagundla/">LinkedIn</a><a class="btn" href="https://github.com/MulagundlaSrinitha">GitHub</a></div></div></footer>
+
+<script>{
+const $=i=>document.getElementById(i);
+$('reveal').addEventListener('input',e=>$('scan').style.setProperty('--x',e.target.value+'%'));
+const press=(box,b)=>box.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b));
+const shots=[['admin','Dashboard'],['apps','Applications'],['jobs','Job search'],['home','Careers home']];
+$('tabs').innerHTML=shots.map(s=>`<button id="t-${s[0]}">${s[1]}</button>`).join('');
+const show=n=>{const s=shots[n];$('shot').src=`img/${s[0]}.jpg`;$('shot').alt=s[1]+' screen';$('shotcap').textContent=s[1]+' screen, shown with sample data.';press($('tabs'),$('t-'+s[0]))};
+shots.forEach((s,n)=>$('t-'+s[0]).onclick=()=>show(n));show(0);
+const cls=['Glioma','Meningioma','No tumor','Pituitary'],cm=[[12,25,10,1],[0,58,0,0],[0,0,53,0],[4,4,0,30]],
+say=['Only 12 of 48 gliomas were caught. 25 were called meningioma, and 10 were called tumor-free, the most serious mistake here.','All 58 meningiomas were caught. The model also over-uses this label: 29 other scans were called meningioma too.','All 53 clear scans were recognised as clear.','30 of 38 pituitary tumors were caught. The other 8 were split evenly between glioma and meningioma.'];
+$('pick').innerHTML=cls.map((c,i)=>`<button id="p${i}">${c}</button>`).join('');
+$('bars').innerHTML=cls.map((c,i)=>`<div class="br" id="r${i}"><span>${c}</span><div><i></i></div><b></b></div>`).join('');
+const pick=n=>{const t=cm[n].reduce((a,b)=>a+b);cm[n].forEach((v,i)=>{const r=$('r'+i);r.className='br'+(i===n?' ok':'');r.querySelector('i').style.width=v/t*100+'%';r.querySelector('b').textContent=v});$('say').textContent=say[n];press($('pick'),$('p'+n))};
+cls.forEach((c,i)=>$('p'+i).onclick=()=>pick(i));pick(0);
+const lv=[['Late blight',90.99],['Healthy',85.91],['Early blight',99.64],['Late blight',82.81],['Early blight',90.64],['Late blight',94.17]],hint=$('res').textContent,gs=[...$('guess').children];
+let k=0,score=0,done=false;
+const load=()=>{done=false;$('lf').src=`img/leaf${k}.jpg`;$('q').textContent=`Can you match the model? Leaf ${k+1} of 6`;$('res').textContent=hint;$('next').textContent='Next leaf';gs.forEach(b=>{b.disabled=false;b.classList.remove('on')})};
+gs.forEach(b=>b.onclick=()=>{if(done)return;done=true;const[a,c]=lv[k],ok=b.dataset.g===a;score+=ok;gs.forEach(x=>{x.disabled=true;x.classList.toggle('on',x.dataset.g===a)});
+$('res').textContent=(ok?'You matched it. ':'Not this time. ')+`The leaf is ${a==='Healthy'?'healthy':'showing '+a.toLowerCase()}, and the model was ${c}% confident.`+(k===5?` You got ${score} of 6.`:'');if(k===5)$('next').textContent='Play again'});
+$('next').onclick=()=>{k=(k+1)%6;if(!k)score=0;load()};
+$('copy').onclick=async()=>{try{await navigator.clipboard.writeText('mulagundlasrinitha@gmail.com');$('copy').textContent='Copied'}catch{$('copy').textContent='Select the address above'}setTimeout(()=>$('copy').textContent='Copy email',2000)};
+}</script></body></html>
